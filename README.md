@@ -4,7 +4,8 @@ Experimental training-free mathematical framework for signature-guided, coherenc
 
 An experimental, training-free mathematical framework exploring **complementary integration**, **signature-guided pipeline initialization**, **coherence-driven synthesis**, and **hierarchical representation** across image, text, and time-series domains.
 
-> **Status:** Early Experimental Prototype (`Research / Proof of Concept`). Contributions, critical feedback, and experiments are welcome.
+> **Status: Conceptual & Architectural Prototype (Untested / Pre-Benchmark)**  
+> This repository translates the core mathematical hypothesis of ICPS into an initial modular codebase. It has **not** yet been empirically validated or benchmarked. Contributions, bug reports, theoretical critiques, and experimental runs are warmly welcomed.
 
 ## Key Concepts
 - **Algorithm Signatures & Dynamic Pairing:** Operators (e.g., FFT, Sobel, PCA, statistical/frequency/time-series transforms) carry mathematical signatures matched against local part descriptors.
